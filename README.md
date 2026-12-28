@@ -1,4 +1,4 @@
-# hiranqrlib
+# Hiran QR Generator Library
 
 A single-header C++17 library for QR Code, Micro QR, rMQR and Frame style QR. It writes PNG and SVG and needs no external libraries.
 
